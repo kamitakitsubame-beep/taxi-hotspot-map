@@ -1,27 +1,10 @@
 {
-  "updated_at": "2026-11-30T10:41:37+09:00",
+  "updated_at": "2026-12-01T18:07:59+09:00",
   "events": [
-    {
-      "id": "wp-e621842",
-      "title": "第77回むつめ祭",
-      "date": "2026-11-30",
-      "date_end": "2026-11-30",
-      "venue": "埼玉大学（さいたま市桜区）",
-      "category": "",
-      "demand_level": "medium",
-      "demand_comment": "中規模イベント。来場者の行き帰りで駅・会場周辺に需要が見込まれます。",
-      "source_url": "https://www.walkerplus.com/event/ar0311e621842/",
-      "lat": 35.86197,
-      "lng": 139.60759,
-      "_geo_key_place": "埼玉大学",
-      "_geo_key_city": "さいたま市桜区",
-      "time_start": "10:00",
-      "time_end": "19:00"
-    },
     {
       "id": "wp-e17516",
       "title": "GMO winter illumination in けやきひろば～If Snow～",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "date_end": "2027-01-24",
       "venue": "けやきひろば（さいたま市中央区）",
       "category": "",
@@ -38,7 +21,7 @@
     {
       "id": "wp-e449673",
       "title": "さいたま新都心駅前東西自由通路イルミネーション",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "date_end": "2027-02-14",
       "venue": "さいたま新都心（さいたま市中央区）",
       "category": "",
@@ -452,6 +435,23 @@
       "_geo_key_place": "クレアこうのす　小ホール",
       "_geo_key_city": "鴻巣市",
       "time_start": "14:00",
+      "time_end": "16:00"
+    },
+    {
+      "id": "wp-e623687",
+      "title": "0歳からのコンサート　音育ランド　埼玉",
+      "date": "2026-12-15",
+      "date_end": "2026-12-16",
+      "venue": "NEEDSさいたま新都心 by T&G WEDDING（さいたま市大宮区）",
+      "category": "",
+      "demand_level": "high",
+      "demand_comment": "大規模イベント。終了時間帯に会場周辺で需要集中の可能性。早めの待機を推奨。",
+      "source_url": "https://www.walkerplus.com/event/ar0311e623687/",
+      "lat": 35.91709,
+      "lng": 139.63122,
+      "_geo_key_place": "NEEDSさいたま新都心 by T&G WEDDING",
+      "_geo_key_city": "さいたま市大宮区",
+      "time_start": "10:00",
       "time_end": "16:00"
     }
   ]
