@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01T18:07:59+09:00",
+  "updated_at": "2026-12-03T00:50:13+09:00",
   "events": [
     {
       "id": "wp-e17516",
       "title": "GMO winter illumination in けやきひろば～If Snow～",
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "date_end": "2027-01-24",
       "venue": "けやきひろば（さいたま市中央区）",
       "category": "",
@@ -21,7 +21,7 @@
     {
       "id": "wp-e449673",
       "title": "さいたま新都心駅前東西自由通路イルミネーション",
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "date_end": "2027-02-14",
       "venue": "さいたま新都心（さいたま市中央区）",
       "category": "",
@@ -352,6 +352,23 @@
       "_geo_key_city": "さいたま市大宮区",
       "time_start": "14:00",
       "time_end": "15:30"
+    },
+    {
+      "id": "wp-e626256",
+      "title": "プラネタリウム特別投影　星空リラクゼーション「クリスマスの星空」",
+      "date": "2026-12-12",
+      "date_end": "2026-12-13",
+      "venue": "川口市立科学館（川口市）",
+      "category": "",
+      "demand_level": "low",
+      "demand_comment": "小規模・長期開催など。需要は限定的。近くを通る際の参考に。",
+      "source_url": "https://www.walkerplus.com/event/ar0311e626256/",
+      "lat": 35.82768,
+      "lng": 139.71986,
+      "_geo_key_place": "川口市立科学館",
+      "_geo_key_city": "川口市",
+      "time_start": "15:30",
+      "time_end": "16:20"
     },
     {
       "id": "wp-e622068",
