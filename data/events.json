@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T08:13:37+09:00",
+  "updated_at": "2026-12-20T07:38:08+09:00",
   "events": [
     {
       "id": "wp-e624269",
       "title": "アフリカン現代アート　ティンガティンガ原画展＠そごう大宮店",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "date_end": "2026-12-24",
       "venue": "そごう大宮店（さいたま市大宮区）",
       "category": "",
@@ -19,43 +19,9 @@
       "time_end": "20:00"
     },
     {
-      "id": "wp-e623856",
-      "title": "冬のボードゲームふぇすた",
-      "date": "2026-12-19",
-      "date_end": "2026-12-19",
-      "venue": "さいたま市産業文化センター3階会議室（さいたま市中央区）",
-      "category": "",
-      "demand_level": "low",
-      "demand_comment": "小規模・長期開催など。需要は限定的。近くを通る際の参考に。",
-      "source_url": "https://www.walkerplus.com/event/ar0311e623856/",
-      "lat": 35.89918,
-      "lng": 139.62231,
-      "_geo_key_place": "さいたま市産業文化センター3階会議室",
-      "_geo_key_city": "さいたま市中央区",
-      "time_start": "10:00",
-      "time_end": "16:30"
-    },
-    {
-      "id": "wp-e624369",
-      "title": "大宴会フェスティバル～飲んで笑って歌でも歌って騒ごうよ～",
-      "date": "2026-12-19",
-      "date_end": "2026-12-19",
-      "venue": "清龍酒造 清水亭（蓮田市）",
-      "category": "",
-      "demand_level": "medium",
-      "demand_comment": "中規模イベント。来場者の行き帰りで駅・会場周辺に需要が見込まれます。",
-      "source_url": "https://www.walkerplus.com/event/ar0311e624369/",
-      "lat": 35.99409,
-      "lng": 139.66325,
-      "_geo_key_place": "清龍酒造 清水亭",
-      "_geo_key_city": "蓮田市",
-      "time_start": "12:30",
-      "time_end": "15:30"
-    },
-    {
       "id": "wp-e210630",
       "title": "2026 埼大イルミネーション「ランタンフェスティバル」",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "date_end": "2026-12-25",
       "venue": "埼玉大学（さいたま市桜区）",
       "category": "",
@@ -72,7 +38,7 @@
     {
       "id": "wp-e17516",
       "title": "GMO winter illumination in けやきひろば～If Snow～",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "date_end": "2027-01-24",
       "venue": "けやきひろば（さいたま市中央区）",
       "category": "",
@@ -89,7 +55,7 @@
     {
       "id": "wp-e449673",
       "title": "さいたま新都心駅前東西自由通路イルミネーション",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "date_end": "2027-02-14",
       "venue": "さいたま新都心（さいたま市中央区）",
       "category": "",
@@ -104,9 +70,9 @@
       "time_end": "24:00"
     },
     {
-      "id": "arena-8650679",
+      "id": "arena-98043306",
       "title": "BUZZ GOSPEL 2026 ゴスペルクリスマスコンサート",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "date_end": "2026-12-20",
       "venue": "けやきひろば（さいたま市中央区）",
       "category": "コンサート・スポーツ",
@@ -119,7 +85,7 @@
     {
       "id": "wp-e626588",
       "title": "プラネタリウム特別投影「クリスマス」",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "date_end": "2026-12-20",
       "venue": "川口市立科学館（川口市）",
       "category": "",
@@ -166,7 +132,7 @@
       "time_end": "17:00"
     },
     {
-      "id": "arena-1096563",
+      "id": "arena-38141300",
       "title": "JAM HEADS 7th Digital Single“ふゆキュン”リリース記念フリーライブツアー @ けやきひろば",
       "date": "2026-12-23",
       "date_end": "2026-12-23",
@@ -177,6 +143,23 @@
       "source_url": "https://www.saitama-arena.co.jp/schedule/",
       "lat": 35.8966,
       "lng": 139.631
+    },
+    {
+      "id": "wp-e628885",
+      "title": "北本クリスマスナイトマルシェ",
+      "date": "2026-12-24",
+      "date_end": "2026-12-25",
+      "venue": "北本市役所（北本市）",
+      "category": "",
+      "demand_level": "medium",
+      "demand_comment": "中規模イベント。来場者の行き帰りで駅・会場周辺に需要が見込まれます。",
+      "source_url": "https://www.walkerplus.com/event/ar0311e628885/",
+      "lat": 36.02683,
+      "lng": 139.53014,
+      "_geo_key_place": "北本市役所",
+      "_geo_key_city": "北本市",
+      "time_start": "11:00",
+      "time_end": "19:00"
     },
     {
       "id": "wp-e626955",
