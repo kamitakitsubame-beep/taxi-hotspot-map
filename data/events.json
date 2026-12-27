@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-27T08:13:00+09:00",
+  "updated_at": "2026-12-28T08:22:15+09:00",
   "events": [
     {
       "id": "wp-e627970",
       "title": "アーティスト・イン・レジデンスさいたま 成果発表展 みえない輪郭",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "date_end": "2027-01-10",
       "venue": "埼玉県立近代美術館　一般展示室4（さいたま市浦和区）",
       "category": "",
@@ -19,26 +19,9 @@
       "time_end": "17:00"
     },
     {
-      "id": "wp-e626955",
-      "title": "弁天百暇堂 vol.18 廻踏乱舞",
-      "date": "2026-12-27",
-      "date_end": "2026-12-27",
-      "venue": "川口総合文化センター・リリア KAWAIリラホール（催し広場）（川口市）",
-      "category": "",
-      "demand_level": "medium",
-      "demand_comment": "中規模イベント。来場者の行き帰りで駅・会場周辺に需要が見込まれます。",
-      "source_url": "https://www.walkerplus.com/event/ar0311e626955/",
-      "lat": 35.80782,
-      "lng": 139.72411,
-      "_geo_key_place": "川口総合文化センター・リリア KAWAIリラホール（催し広場）",
-      "_geo_key_city": "川口市",
-      "time_start": "14:00",
-      "time_end": "16:00"
-    },
-    {
       "id": "wp-e17516",
       "title": "GMO winter illumination in けやきひろば～If Snow～",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "date_end": "2027-01-24",
       "venue": "けやきひろば（さいたま市中央区）",
       "category": "",
@@ -55,7 +38,7 @@
     {
       "id": "wp-e449673",
       "title": "さいたま新都心駅前東西自由通路イルミネーション",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "date_end": "2027-02-14",
       "venue": "さいたま新都心（さいたま市中央区）",
       "category": "",
@@ -219,6 +202,23 @@
       "_geo_key_city": "さいたま市岩槻区",
       "time_start": "11:00",
       "time_end": "15:30"
+    },
+    {
+      "id": "wp-e618425",
+      "title": "METAL PRIDE Vol.1",
+      "date": "2027-01-11",
+      "date_end": "2027-01-11",
+      "venue": "イコス上尾（上尾市）",
+      "category": "",
+      "demand_level": "low",
+      "demand_comment": "小規模・長期開催など。需要は限定的。近くを通る際の参考に。",
+      "source_url": "https://www.walkerplus.com/event/ar0311e618425/",
+      "lat": 35.97741,
+      "lng": 139.59305,
+      "_geo_key_place": "イコス上尾",
+      "_geo_key_city": "上尾市",
+      "time_start": "17:00",
+      "time_end": "20:30"
     }
   ]
 }
